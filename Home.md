@@ -2,7 +2,9 @@
 
 ## Полезные ссылки
 
-[Дизайн-макет](https://www.figma.com/file/uN5ar9LRpEngLp1BgICkg6/Linguista-Voc-%7C-Makets?type=design&node-id=0-1&mode=design&t=x9lzHfKnMCOzM48s-0)
+[Дизайн-макеты и UI-kit](https://www.figma.com/file/uN5ar9LRpEngLp1BgICkg6/Linguista-Voc-%7C-Makets?type=design&node-id=0-1&mode=design&t=x9lzHfKnMCOzM48s-0)
+
+[Backend-документация](https://linguista.onrender.com/api/schema/docs/)
 
 ## Командная работа с Git
 
